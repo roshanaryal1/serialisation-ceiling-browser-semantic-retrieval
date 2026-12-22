@@ -1,6 +1,6 @@
 # A Serialisation Ceiling in Browser-Native Semantic Retrieval
 
-[![CI](https://github.com/roshanaryal1/serialisation-ceiling-artifact/actions/workflows/ci.yml/badge.svg)](https://github.com/roshanaryal1/serialisation-ceiling-artifact/actions/workflows/ci.yml)
+[![CI](https://github.com/roshanaryal1/serialisation-ceiling-browser-semantic-retrieval/actions/workflows/ci.yml/badge.svg)](https://github.com/roshanaryal1/serialisation-ceiling-browser-semantic-retrieval/actions/workflows/ci.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 
