@@ -7,7 +7,7 @@
 #
 # Use requirements.lock.txt for the exact baseline pins.
 sentence-transformers>=5.6.0,<6.0
-transformers>=5.10.4,<6.0
+transformers>=5.25.0,<6.0
 torch>=2.13.0,!=2.14.*,<3.0  # GHSA-v32g-mr63-3j83 affects 2.14.x and is fixed in 2.15.0
 numpy>=1.26,<2.0
 scikit-learn>=1.4,<2.0
