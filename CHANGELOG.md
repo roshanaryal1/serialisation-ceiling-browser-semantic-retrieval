@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.1.0 - 2026-12-22
+
+First release archived on Zenodo. The published paper corresponds to `v1.0.0`,
+which stays as it was. This release adds the dated corrections and updates
+below; no published number changes.
+
 - The GitHub repository is now `serialisation-ceiling-browser-semantic-retrieval`,
   to match the paper title. It was `serialisation-ceiling-artifact`; that URL
   redirects here. Data and code are unchanged.
