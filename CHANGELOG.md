@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- The GitHub repository is now `serialisation-ceiling-browser-semantic-retrieval`,
+  to match the paper title. It was `serialisation-ceiling-artifact`; that URL
+  redirects here. Data and code are unchanged.
 - The paper is published in the SSD 2026 proceedings (Atlantis Press,
   12 December 2026, pp. 20-35, doi:10.2991/978-94-6239-899-3_3). README,
   `CITATION.cff` and `.zenodo.json` now cite the published version.
